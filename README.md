@@ -1,6 +1,6 @@
 # Analisi catalogo Netflix — Data Visualization 
 
-Analisi esplorativa e visuale del catalogo Netflix (`netflix_titles.csv`, **8.807 titoli**) realizzata nell'ambito del percorso **Master in AI e Agenti AI per il Business** (Università degli Studi Guglielmo Marconi & start2impact), con l'obiettivo di valutare trend storici, distribuzione geografica, target per rating e struttura multi-genere del catalogo.
+Analisi esplorativa e visuale del catalogo Netflix (`netflix_titles.csv`, **8.807 titoli**) realizzata nell'ambito del percorso **Master in AI e Agenti AI per il Business** (Università degli Studi Guglielmo Marconi e start2impact), con l'obiettivo di valutare trend storici, distribuzione geografica, target per rating e struttura multi-genere del catalogo.
 
 ## Risorse del progetto
 
